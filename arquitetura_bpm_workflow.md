@@ -29,18 +29,13 @@ Ficam fora do escopo inicial ERP, RPA e gestão eletrônica completa de document
 | Frontend | Angular + TypeScript | Interface e regras de apresentação |
 | Componentes visuais | PrimeNG + Tailwind CSS | Componentes e estilização |
 | Editor de processos | bpmn-js | Modelagem BPMN 2.0 |
-| Editor de formulários | form-js | Construção e renderização de formulários |
+
 | Backend | Laravel (PHP) | API e regras de negócio |
 | Motor BPMN | Flowable Engine (Java) | Execução de workflows |
 | Banco de dados | PostgreSQL | Persistência relacional e JSONB |
 | Cache e filas | Redis + Laravel Horizon | Cache e processamento assíncrono |
 | Tempo real | Laravel Reverb / WebSocket | Atualizações e notificações |
-| Autenticação | Microsoft Entra ID + OpenID Connect | SSO e integração corporativa |
-| Anexos | MinIO ou Amazon S3 | Armazenamento de objetos |
 | Excel | PhpSpreadsheet | Exportação de relatórios XLSX |
-| Dashboards | Apache ECharts | Indicadores e gráficos |
-| Testes frontend | Playwright | Testes ponta a ponta |
-| Testes backend | Pest | Testes unitários e de integração |
 | Testes de carga | k6 | Validação de desempenho |
 | Observabilidade | OpenTelemetry + Grafana | Telemetria e monitoramento |
 | Infraestrutura | Docker + Nginx | Contêineres e proxy reverso |
