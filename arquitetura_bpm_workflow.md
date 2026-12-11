@@ -29,7 +29,7 @@ Ficam fora do escopo inicial ERP, RPA e gestão eletrônica completa de document
 | Frontend | Angular + TypeScript | Interface e regras de apresentação |
 | Componentes visuais | PrimeNG + Tailwind CSS | Componentes e estilização |
 | Editor de processos | bpmn-js | Modelagem BPMN 2.0 |
-
+| Editor de formulário | form-js | - |
 | Backend | Laravel (PHP) | API e regras de negócio |
 | Motor BPMN | Flowable Engine (Java) | Execução de workflows |
 | Banco de dados | PostgreSQL | Persistência relacional e JSONB |
