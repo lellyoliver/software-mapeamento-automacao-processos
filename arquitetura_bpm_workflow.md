@@ -57,8 +57,6 @@ flowchart TD
     L --> E[Flowable Engine]
     L --> P[(PostgreSQL: aplicação)]
     L --> R[(Redis)]
-    L --> S[MinIO / S3]
-    L --> I[Microsoft Entra ID]
     E --> EP[(PostgreSQL: motor BPMN)]
 ```
 
